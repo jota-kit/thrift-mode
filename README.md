@@ -41,7 +41,7 @@ Claude Code의 새 확장 형식(hooks module)을 씁니다. Claude Code를 최�
 여러 세션을 작은 팀처럼 굴리는 운영 체계(인계서·사람 손 대기열·오늘 패널·백그라운드 감시·자동 인계·CLAUDE.md 지휘 규칙)는 유료판 **Solo Company OS**에 있습니다.
 Run several Claude Code sessions like a small team (handoff notes, a human-tasks queue, a live today panel, a background-job watchdog, auto-handoff and lead/worker CLAUDE.md rules): **Solo Company OS**.
 
-[Solo Company OS — $19 for the first 30 buyers](https://buy.polar.sh/polar_cl_yFyQUzvsBRqxsE65Pu69YpXoiYGH0WyK4luEr34HK3R)
+[Solo Company OS — $19 for the first 30 buyers](https://buy.polar.sh/polar_cl_Z8YmCGCuTjizTCAboIKLmLLRp9suqiPmp9PJq08yKfS)
 
 ## 라이선스 / License
 
