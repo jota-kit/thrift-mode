@@ -1,0 +1,7 @@
+{
+  "name": "thrift-mode",
+  "version": "1.0.0",
+  "description": "Stretch your Claude Code limits: simple subagent work (lookups, listings, renames, tallies) goes to Haiku or Sonnet automatically, judgment work stays on your main model.",
+  "author": { "name": "jota" },
+  "types": "./types/index.d.ts"
+}

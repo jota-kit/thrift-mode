@@ -1,0 +1,6 @@
+{
+  "name": "jota",
+  "owner": { "name": "jota" },
+  "description": "Claude Code mods from a one-person company run by AI agents.",
+  "plugins": [{ "name": "thrift-mode", "source": "./" }]
+}
