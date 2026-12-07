@@ -5,6 +5,9 @@ thrift-mode는 이런 일을 Haiku나 Sonnet에 자동으로 넘기고, 판단·
 
 Your Claude Code limit drains faster when the most expensive model also does the busywork. thrift-mode sends simple subagent work to Haiku or Sonnet automatically and keeps judgment work on your main model.
 
+먼저 내 토큰이 어디로 가는지 보고 싶다면: [Claude Code 토큰 진단](https://cc-token-check.musunsai.workers.dev) (브라우저 안에서만 읽음, 업로드 없음).
+See where your tokens go first: [Claude Code token check](https://cc-token-check.musunsai.workers.dev) (runs in your browser, nothing uploaded).
+
 ## 설치 / Install
 
 Claude Code 터미널에서 / In a Claude Code terminal session:
