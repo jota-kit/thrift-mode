@@ -16,5 +16,9 @@
     "cost",
     "usage-limits"
   ],
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "displayName": "Thrift Mode",
+  "supportUrl": "https://github.com/jota-kit/thrift-mode/issues",
+  "documentationUrl": "https://github.com/jota-kit/thrift-mode/blob/directory/README.md",
+  "privacyPolicyUrl": "https://github.com/jota-kit/thrift-mode/blob/directory/PRIVACY.md"
 }
