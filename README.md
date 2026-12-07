@@ -34,7 +34,11 @@ Claude Code 터미널에서 / In a Claude Code terminal session:
 
 ## 요구 사항 / Requirements
 
-Claude Code의 새 확장 형식(hooks module)을 씁니다. Claude Code를 최신으로 올려 주세요. Uses the hooks-module mod format; update Claude Code to the latest version.
+- `scout`·`clerk` 에이전트는 어디서나 됩니다. The `scout` and `clerk` agents work everywhere.
+- 자동 배분 훅은 Claude Code의 새 확장 형식(hooks module)을 씁니다. Claude 데스크톱 앱의 Code 탭에서는 바로 켜집니다. 터미널 CLI(2.1.283 기준)에서는 아직 시험 기능이라, 실행 전에 `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1`을 설정해야 켜집니다.
+  The auto-routing hook uses the new hooks-module format. It is on in the Code tab of the Claude desktop app. In the terminal CLI (as of 2.1.283) it is still early access: set `CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1` before launching `claude`.
+- 훅이 꺼져 있어도 `thrift-mode:scout`·`thrift-mode:clerk`를 직접 부르면 같은 절약이 됩니다. Without the hook, call `thrift-mode:scout` / `thrift-mode:clerk` by name for the same savings.
+- SSH 키가 없으면 마켓플레이스를 https 주소로 추가하세요. No SSH key? Add the marketplace by https: `/plugin marketplace add https://github.com/jota-kit/thrift-mode.git`
 
 ## 더 필요하면 / Want the full setup?
 
