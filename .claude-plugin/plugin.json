@@ -1,7 +1,20 @@
 {
   "name": "thrift-mode",
   "version": "1.0.0",
-  "description": "Stretch your Claude Code limits: simple subagent work (lookups, listings, renames, tallies) goes to Haiku or Sonnet automatically, judgment work stays on your main model.",
-  "author": { "name": "jota" },
-  "types": "./types/index.d.ts"
+  "description": "Two cheap subagents for Claude Code busywork: a read-only Haiku scout for find/list/count and a Sonnet clerk for mechanical edits, so your main model is saved for judgment.",
+  "author": {
+    "name": "Jota Kit",
+    "url": "https://github.com/jota-kit"
+  },
+  "homepage": "https://github.com/jota-kit/thrift-mode",
+  "repository": "https://github.com/jota-kit/thrift-mode",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "haiku",
+    "sonnet",
+    "cost",
+    "usage-limits"
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
