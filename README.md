@@ -7,7 +7,7 @@ Your Claude Code limit drains faster when the most expensive model also does the
 
 먼저 내 토큰이 어디로 가는지 보고 싶다면: [Claude Code 토큰 진단](https://cc-token-check.musunsai.workers.dev) (브라우저 안에서만 읽음, 업로드 없음).
 See where your tokens go first: [Claude Code token check](https://cc-token-check.musunsai.workers.dev) (runs in your browser, nothing uploaded).
-Why it matters: [75% of my Claude Code input came after reply #400 of a session](https://cc-token-check.musunsai.workers.dev/why?from=gh) (137,076 responses from my own logs).
+Why it matters: [75% of my Claude Code input came after reply #400 of a session](https://cc-token-check.musunsai.workers.dev/why?from=gh) (137,076 responses from my own logs). Source of the checker: [jota-kit/claude-code-token-check](https://github.com/jota-kit/claude-code-token-check).
 
 ## 설치 / Install
 
